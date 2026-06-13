@@ -1,0 +1,12 @@
+/* PortalNeo stylesheet */
+
+/* If any custom helper styles are needed, define them here */
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  font-family: 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
